@@ -1,0 +1,10 @@
+<svg width="600" height="180" viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg">
+  <!-- Three rising bars -->
+  <rect x="20" y="106" width="20" height="50" rx="10" fill="#9FE1CB"/>
+  <rect x="50" y="76" width="20" height="80" rx="10" fill="#1D9E75"/>
+  <rect x="80" y="46" width="20" height="110" rx="10" fill="#EF9F27"/>
+  <!-- Wordmark dark -->
+  <text x="122" y="122" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#2C2C2A" letter-spacing="2">SOLFORM</text>
+  <!-- Tagline -->
+  <text x="124" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#888780" letter-spacing="4">MOVE · GROW · BELONG</text>
+</svg>

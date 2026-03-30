@@ -1,0 +1,12 @@
+<svg width="600" height="180" viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="180" fill="#F5F3EC"/>
+  <!-- Sunrise arc -->
+  <path d="M18 118 A62 62 0 0 1 142 118" fill="none" stroke="#EF9F27" stroke-width="5" stroke-linecap="round"/>
+  <!-- Rising line + sun dot -->
+  <line x1="80" y1="118" x2="80" y2="58" stroke="#1D9E75" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="80" cy="50" r="9" fill="#1D9E75"/>
+  <!-- Wordmark -->
+  <text x="164" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="400" fill="#2C2C2A" letter-spacing="0">Solform</text>
+  <!-- Tagline -->
+  <text x="166" y="136" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#888780" letter-spacing="4.5">WELLNESS COMMUNITY</text>
+</svg>
